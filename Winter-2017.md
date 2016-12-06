@@ -24,5 +24,6 @@ Week | Description | Discussion | Learn
 
 ## Feature development ideas
 - **Turtlebot**: Set up CodeIt on the Turtlebot
-- **More Blinky questions**: Add more types of questions to Blinky
-- ****:
+- **More Blinky questions**: Add more types of questions to Blinky (Likert scale, star rating, number, passcode, text input, dropdown)
+- **Step through programs**: Add a button to step through programs instead of running them all at once
+- **Highlight text programs**: Highlight JavaScript programs as each line is executed
