@@ -1,3 +1,8 @@
+## Overview
+This quarter, undergraduate researchers will use Code3 to program three different projects on the PR2.
+There will be a weekly meeting and reading, which will serve as an introduction to robotics research and the necessary technical skills to do research.
+Each student will have a graduate student mentor.
+
 ## Schedule
 
 Week | Description | Discussion | Learn
