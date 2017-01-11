@@ -28,7 +28,7 @@ In that case, you should exclude the tabletop from the box, or else the robot wo
 If your custom landmark is not a tabletop object, then you can make the landmark as you please.
 
 Once you are satisfied with your box, go to the terminal window in which you ran `object_search.launch`.
-You should see a prompt in the terminal to give the landmark a name.
+You should see a prompt in the terminal to give the landmark a name (e.g., "Can").
 Once you type a name and press enter, the landmark will be saved to MongoDB under that name.
 In Rviz, you will see the landmark as a green box.
 
@@ -53,6 +53,13 @@ You can also right click on an arrow to change a gripper pose's reference frame.
 
 # Execute the action
 Once you are done creating the action, you can rename and execute the action as described in previous tutorials.
+
+Try moving the can so that is out of the robot's reach and execute the action.
+The robot should make an error sound and/or shake its head.
+In Rviz, you should see that the gripper poses relative to the landmark turn grey.
+This indicates that these poses are unreachable.
+
+If you take the object away, the robot will also fail to execute the action because it needs to locate at least one instance of each landmark.
 
 # Tips
 ## Designing custom landmarks
