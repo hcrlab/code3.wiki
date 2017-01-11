@@ -29,4 +29,9 @@ roslaunch pr2_pbd_interaction pbd_frontend.launch
 ```
 
 Finally, click on the **PbD actions** app in the side menu to start CustomActions.
+Look in the dashboard for the message, "Interaction initialized."
+This tells you that the PbD backend launched successfully.
+
 Then, middle-click on the **CodeIt!** app to open CodeIt in a new tab.
+Look in the dashboard for the message, "CodeIt! for the PR2 is ready."
+This tells you that the CodeIt backend launched successfully.
