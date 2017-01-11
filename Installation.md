@@ -6,7 +6,7 @@ Code3 runs on web browsers using the Robot Web Server (RWS) framework.
 RWS is a server and a frontend that allows you to create and upload "apps" to your robot.
 Each of the components of Code3 is a separate app on RWS.
 
-# Preliminaries
+# Install dependencies
 Code3 runs on ROS Indigo.
 These instructions assume you already have ROS installed and have a catkin workspace in `~/catkin_ws_indigo`.
 
@@ -35,7 +35,7 @@ sudo pip install pymongo
 curl https://install.meteor.com/ | sh
 ```
 
-# Install the software
+# Install/build Code3
 Copy the `pr2.rosinstall` into the `src` directory of your catkin workspace, then run `wstool up -j8`.
 This downloads all of the code for Code3, plus some other stuff that is not strictly necessary (again, we hope to streamline this in the future).
 
@@ -60,7 +60,7 @@ This should take a few minutes:
 catkin build
 ```
 
-### Common build errors
+## Common build errors
 **MoveIt errors**:
 If you have a MoveIt-related build error, try installing all the available MoveIt packages with `sudo apt-get install ros-indigo-moveit-*`.
 
@@ -68,7 +68,7 @@ If you have a MoveIt-related build error, try installing all the available MoveI
 If you get a bunch of gmock errors, then the system version of gmock doesn't match with the version of gmock expected by the [rapid](https://github.com/jstnhuang/rapid) library.
 See the rapid library's README to see how to install the latest version of gmock.
 
-## Configure Robot Web Server (RWS)
+# Configure Robot Web Server (RWS)
 The [RWS Wiki](https://github.com/hcrlab/rws/wiki) has instructions on how to configure RWS.
 Make sure to build the frontend using `gulp`.
 As part of the .rosinstall file, you already downloaded some RWS apps.
@@ -79,7 +79,7 @@ This can be a simulated robot.
 You also want to put nodes that multiple apps need.
 See [our bringup file](https://github.com/hcrlab/rws/blob/master/launch/rws.launch) as an example.
 
-## Build the web frontends
+# Build the web frontends
 All of our web frontends are built with Polymer.
 They all manage their dependencies using bower.
 Some of these apps were built using the Polymer Starter Kit, while some of them were built with the newer Polymer CLI.
@@ -116,7 +116,7 @@ Here are all the web applications you need to run this process for:
 - rws_landmarks
 - rws_pr2_pbd
 
-## CodeIt
+# Build the CodeIt backend
 CodeIt has a backend written with Meteor (a Node.js framework) that needs to be build separately.
 [See the CodeIt README for installation instructions.](https://github.com/hcrlab/code_it)
 Note that building the CodeIt *backend* requires Node v0.10.40, while building the CodeIt *frontend* requires any recent version of Node (e.g., 5+).
