@@ -125,3 +125,6 @@ This is why we recommended using `nvm` to easily swap between versions of Node.
 You should have already installed an implementation of the CodeIt API for the PR2 (`code_it_pr2`).
 Support for the Fetch robot is forthcoming.
 You can also use CodeIt with the Turtlebot 2, see [code_it_turtlebot](https://github.com/hcrlab/code_it_turtlebot).
+
+# Running Code3
+Read the [user guide](https://github.com/hcrlab/code3/wiki/User-guide) for information on running and using Code3.
