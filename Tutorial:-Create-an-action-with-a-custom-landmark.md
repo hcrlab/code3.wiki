@@ -5,7 +5,7 @@ They can just as easily represent parts of the scene or even the lack of objects
 You can learn more about the CustomLandmarks system in the paper, [Programming by Demonstration with User-Specified Perceptual Landmarks](https://arxiv.org/abs/1612.00565).
 
 In this tutorial, we will use CustomLandmarks to program the robot to pick a can off a table and place it in a box.
-As in [[Tutorial:-Create-a-simple-action]], we assume you are using a wireless microphone for voice commands.
+As in [[Tutorial: Create a simple action]], we assume you are using a wireless microphone for voice commands.
 
 # Create the action
 Say ***Create new action***.
