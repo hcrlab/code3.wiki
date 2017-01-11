@@ -23,3 +23,8 @@ This is because PbD checks for a CustomLandmarks service on startup, and if it d
 ### The `Stop` button doesn't appear when running a program.
 We recommend running CodeIt in a separate tab, which can help with the websocket connection.
 If the Stop button doesn't appear, you can just refresh the page and it should appear.
+
+### CodeIt says "Failed to reset screen on program stop."
+CodeIt is designed to be run in conjunction with a tablet interface representing the robot's face ([blinky](https://github.com/hcrlab/blinky)).
+You should open up Blinky on the tablet and make sure it is connected (a yellow exclamation mark appears on the face if Blinky is not connected).
+If it is not connected, make sure you are running the correct instance of Blinky (each robot has its own instance of Blinky) and refresh the page.
