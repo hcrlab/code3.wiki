@@ -29,7 +29,12 @@ nvm install 0.10.40 # Used for the CodeIt backend.
 nvm use node
 ```
 
-You will also need MongoDB, Meteor, and pymongo.
+You will also need MongoDB, pymongo, and Meteor:
+```
+sudo apt-get install mongodb
+sudo pip install pymongo
+curl https://install.meteor.com/ | sh
+```
 
 ## Install the software
 Copy the `pr2.rosinstall` into the `src` directory of your catkin workspace, then run `wstool up -j8`.
