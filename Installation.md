@@ -1,4 +1,3 @@
-# Installation
 Code3 consists of three components: CustomLandmarks, CustomActions, and CodeIt.
 It evolved as a synthesis of multiple codebases, so installing it is currently an involved process.
 In the future, we hope to streamline the process.
@@ -7,7 +6,7 @@ Code3 runs on web browsers using the Robot Web Server (RWS) framework.
 RWS is a server and a frontend that allows you to create and upload "apps" to your robot.
 Each of the components of Code3 is a separate app on RWS.
 
-## Preliminaries
+# Preliminaries
 Code3 runs on ROS Indigo.
 These instructions assume you already have ROS installed and have a catkin workspace in `~/catkin_ws_indigo`.
 
@@ -36,9 +35,17 @@ sudo pip install pymongo
 curl https://install.meteor.com/ | sh
 ```
 
-## Install the software
+# Install the software
 Copy the `pr2.rosinstall` into the `src` directory of your catkin workspace, then run `wstool up -j8`.
 This downloads all of the code for Code3, plus some other stuff that is not strictly necessary (again, we hope to streamline this in the future).
+
+CodeIt is special because it uses Git submodules.
+Delete it and clone it recursively.
+```
+cd ~/catkin_ws_indigo/src
+rm -rf code_it
+git clone git@github.com:hcrlab/code_it.git --recursive
+```
 
 Next, run `rosdep` to install the needed dependencies:
 ```
@@ -80,6 +87,12 @@ To make sure you have all the tools available, run:
 ```
 nvm use node
 npm install -g yo bower gulp grunt-cli polymer-cli generator-polymer
+```
+
+For CodeIt, build the blocks first:
+```
+cd ~/catkin_ws_indigo/src/code_it/frontend/app/blockly
+python build.py
 ```
 
 The procedure to build each web application is the same:
