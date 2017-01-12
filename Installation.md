@@ -14,7 +14,7 @@ If in doubt, just follow the instructions below.
 
 The install script is opinionated in a few areas:
 - You must be running ROS Indigo on Ubuntu 14.04
-- Git repos will be cloned over HTTPS instead of SSH. If you want to clone everything over SSH instead of HTTPS, remove the first and last commands of the script.
+- Git repos will be cloned over SSH. The script attempts to clone everything over HTTPS but that doesn't appear to work.
 - Catkin packages for Code3 will be installed in `~/catkin_ws_indigo`.
 - It will install the latest version of [Google Test](https://github.com/google/googletest) on your system and store the source in `~/local/googletest`.
 - It will install all of the software described in the installation directions below (MongoDB, Meteor, Node, catkin tools, etc.)
