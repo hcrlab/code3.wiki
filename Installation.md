@@ -6,9 +6,22 @@ Code3 runs on web browsers using the Robot Web Server (RWS) framework.
 RWS is a server and a frontend that allows you to create and upload "apps" to your robot.
 Each of the components of Code3 is a separate app on RWS.
 
+# Epic install script
+You can try to install Code3 using the script [install_code3.sh](https://github.com/hcrlab/code3/blob/master/install_code3.sh).
+This is a very simple install script that just automates the installation directions described below.
+You should look it over carefully before running it.
+If in doubt, just follow the instructions below.
+
+The install script is opinionated in a few areas:
+- You must be running ROS Indigo on Ubuntu 14.04
+- Git repos will be cloned over HTTPS instead of SSH. If you want to clone everything over SSH instead of HTTPS, remove the first and last commands of the script.
+- Catkin packages for Code3 will be installed in `~/catkin_ws_indigo`.
+- It will install the latest version of [Google Test](https://github.com/google/googletest) on your system and store the source in `~/local/googletest`.
+- It will install all of the software described in the installation directions below (MongoDB, Meteor, Node, catkin tools, etc.)
+
 # Install dependencies
-Code3 runs on ROS Indigo.
-These instructions assume you already have ROS installed and have a catkin workspace in `~/catkin_ws_indigo`.
+If you do not want to use the install script above, then you can manually install Code3 by following these instructions.
+These instructions assume you already have ROS Indigo installed on Ubuntu 14.04 and have a catkin workspace in `~/catkin_ws_indigo`.
 
 We recommend using [wstool](http://wiki.ros.org/wstool) and [catkin_tools](https://catkin-tools.readthedocs.io/en/latest/) with ROS.
 ```
