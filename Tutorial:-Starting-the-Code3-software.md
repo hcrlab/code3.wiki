@@ -1,4 +1,6 @@
 # 1. Start the robot by visiting RWS
+RWS is tested using Chrome.
+If you have issues with the website in other browsers, please report it and try using Chrome in the meantime.
 To run the system, start RWS by running `python development_server.py` (inside the RWS src directory).
 This should start the robot (or simulated robot) as configured in your RWS secrets.py.
 Or, if you have deployed RWS on your robot, just visit the URL for the robot.
